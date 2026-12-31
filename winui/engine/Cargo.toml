@@ -1,0 +1,18 @@
+[package]
+name = "rusty-bluetooth-engine"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+windows = { version = "0.61.3", features = [
+    "Devices_Bluetooth_GenericAttributeProfile", "Devices_Enumeration",
+    "Devices_Radios", "Foundation", "Foundation_Collections", "Media_Audio",
+    "Storage_Streams", "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Devices_Properties", "Win32_System_WinRT",
+] }
+windows-collections = "0.2"
+windows-future = "0.2.1"
